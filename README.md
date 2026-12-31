@@ -82,15 +82,3 @@ npm test
 **Chế độ Client trước: kiểm tra từng ô dưới 1 ms, chỉ tốn 1 request khi gửi form hợp lệ**
 
 ![Chế độ Client trước: kiểm tra từng ô dưới 1 ms, chỉ tốn 1 request khi gửi form hợp lệ](screenshots/02-client-truoc.png)
-
-**Server từ chối tên đã có người dùng**
-
-![Server từ chối tên đã có người dùng](screenshots/03-server-409.png)
-
-**Kết quả npm run benchmark**
-
-![Kết quả npm run benchmark](screenshots/04-benchmark.png)
-
-**Kết quả npm test**
-
-![Kết quả npm test](screenshots/05-test.png)
