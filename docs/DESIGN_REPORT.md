@@ -1,6 +1,6 @@
 # Báo cáo thiết kế Lab 01: Tách kiểm tra dữ liệu để che độ trễ WAN
 
-**Học phần:** INT1405 Hệ thống Phân tán. **Chương:** Lecture 01. **Sinh viên:** Trần Nguyên, N23DCCN041, D23CQCN01-N. **Giảng viên:** Lê Hà Thanh.
+**Học phần:** INT1405 Hệ thống Phân tán. **Chương:** Lecture 01. **Sinh viên:** Trần Cao Nguyên, N23DCCN041, D23CQCN01-N. **Giảng viên:** Lê Hà Thanh.
 
 ## 1. Kiến trúc
 
