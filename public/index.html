@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab 01: Che độ trễ mạng</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Đăng ký tài khoản</h1>
+    <p>Lab 01, INT1405 Hệ thống Phân tán. RTT mô phỏng: <b id="rtt">...</b></p>
+  </header>
+  <div class="columns">
+    <section>
+      <form id="form" novalidate>
+        <fieldset>
+          <legend>Nơi kiểm tra dữ liệu</legend>
+          <label class="choice"><input type="radio" name="mode" value="client" checked> Client trước, server sau</label>
+          <label class="choice"><input type="radio" name="mode" value="server"> Chỉ server (cách truyền thống)</label>
+        </fieldset>
+        <label for="username">Tên đăng nhập</label>
+        <input id="username" name="username" autocomplete="username" aria-describedby="username-msg">
+        <p class="msg" id="username-msg"></p>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-msg">
+        <p class="msg" id="email-msg"></p>
+        <label for="password">Mật khẩu</label>
+        <input id="password" name="password" type="password" autocomplete="new-password" aria-describedby="password-msg">
+        <p class="msg" id="password-msg"></p>
+        <button id="submit">Đăng ký</button>
+        <p id="result" role="status"></p>
+      </form>
+    </section>
+    <section>
+      <h2>Nhật ký</h2>
+      <table>
+        <thead><tr><th>Thao tác</th><th>Request</th><th>Thời gian chờ</th></tr></thead>
+        <tbody id="log"></tbody>
+      </table>
+      <button id="bench" type="button" class="secondary">Đo 10 lần với dữ liệu sai</button>
+      <p id="bench-result" role="status"></p>
+    </section>
+  </div>
+</main>
+<script src="/rules.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "int1405-lab01-latency-hiding",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tách kiểm tra dữ liệu giữa client và server để che độ trễ WAN",
+  "engines": {"node": ">=18"},
+  "scripts": {
+    "start": "node server.js",
+    "benchmark": "node benchmark.js",
+    "test": "node --test tests/api.test.js"
+  }
+}

@@ -1,0 +1,26 @@
+Kịch bản: điền form 3 lần (2 lần sai, 1 lần đúng). Lấy trung bình 5 lượt.
+
+RTT mô phỏng | Cách kiểm tra      | Request | Chờ báo lỗi (ms) | Tổng thời gian chờ (ms)
+-------------+--------------------+---------+------------------+------------------------
+        0 ms | Chỉ server         |       3 |            3.060 |                    35.8
+        0 ms | Client rồi server  |       1 |            0.003 |                    28.4
+       50 ms | Chỉ server         |       3 |           51.155 |                   179.2
+       50 ms | Client rồi server  |       1 |            0.005 |                    77.1
+      150 ms | Chỉ server         |       3 |          151.397 |                   479.9
+      150 ms | Client rồi server  |       1 |            0.006 |                   177.2
+      300 ms | Chỉ server         |       3 |          301.586 |                   930.5
+      300 ms | Client rồi server  |       1 |            0.005 |                   327.7
+
+Bỏ qua client: gửi thẳng dữ liệu sai tới server
+[SERVER] POST /api/register -> 400 | 2 ms | password
+   PASS mật khẩu yếu: mong đợi 400, nhận 400
+[SERVER] POST /api/register -> 400 | 2 ms | username, email, password
+   PASS thiếu trường: mong đợi 400, nhận 400
+[SERVER] POST /api/register -> 400 | 2 ms | username, email, password
+   PASS sai kiểu dữ liệu: mong đợi 400, nhận 400
+[SERVER] POST /api/register -> 409 | 2 ms | username
+   PASS tên đã có (khác hoa thường): mong đợi 409, nhận 409
+[SERVER] POST /api/register -> 400 | 3 ms | JSON không hợp lệ
+   PASS JSON hỏng: mong đợi 400, nhận 400
+
+TỔNG KẾT: 5/5 trường hợp bị server chặn đúng
