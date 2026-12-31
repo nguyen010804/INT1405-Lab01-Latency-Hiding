@@ -10,7 +10,7 @@
 | Mã sinh viên | N23DCCN041 |
 | Họ tên | Trần Nguyên |
 | Lớp | D23CQCN01-N |
-| Email trường | [EMAIL_TRUONG] |
+| Email trường | n23dccn041@student.ptithcm.edu.vn |
 
 ## B. Thông tin bài tập
 
@@ -75,13 +75,13 @@ npm test
 
 ### Ảnh chụp màn hình chương trình đã chạy
 
-**Chế độ Chỉ server: dữ liệu sai tốn một lượt khứ hồi**
+**Chế độ Chỉ server: mỗi lần gửi form là 1 request, chờ trọn một lượt khứ hồi (hơn 300 ms)**
 
-![Chế độ Chỉ server: dữ liệu sai tốn một lượt khứ hồi](screenshots/01-chi-server.png)
+![Chế độ Chỉ server: mỗi lần gửi form là 1 request, chờ trọn một lượt khứ hồi (hơn 300 ms)](screenshots/01-chi-server.png)
 
-**Chế độ Client trước: báo lỗi ngay, 0 request**
+**Chế độ Client trước: kiểm tra từng ô dưới 1 ms, chỉ tốn 1 request khi gửi form hợp lệ**
 
-![Chế độ Client trước: báo lỗi ngay, 0 request](screenshots/02-client-truoc.png)
+![Chế độ Client trước: kiểm tra từng ô dưới 1 ms, chỉ tốn 1 request khi gửi form hợp lệ](screenshots/02-client-truoc.png)
 
 **Server từ chối tên đã có người dùng**
 
